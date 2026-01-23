@@ -79,7 +79,7 @@ export default function Testimonials() {
     <section className="relative w-full py-24 overflow-hidden">
       <div className="px-6 mb-12">
         <h2 className="text-4xl md:text-5xl text-center">
-          <span className="font-bold">Word on linkedin</span> {" "}
+          <span className="font-bold">Words on Linkedin</span> {" "}
           <span className="text-gradient italic font2">about me</span>
         </h2>
       </div>
