@@ -6,7 +6,7 @@ const GAP = 24;
 const STEP = CARD_WIDTH + GAP;
 const PAUSE = 4000;
 
-const testimonials = [
+export const testimonials = [
   {
     id: 1,
     title: "Hussain is a true inspiration.",

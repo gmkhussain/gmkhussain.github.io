@@ -51,7 +51,7 @@ const SOCIAL_CONFIG = [
 ] as const;
 
 
-const Stats = ({data}  : {data: {}}) => {
+const Stats = ({data}  : {data: any}) => {
  
   
   return <>
@@ -62,7 +62,7 @@ const Stats = ({data}  : {data: {}}) => {
   className="flex flex-wrap items-center gap-4 mb-10"
 >
   {SOCIAL_CONFIG.map(
-    ({ key, label, Icon, gradient, buildHref, isIconOnly }) => {
+    ({ key, label, Icon, gradient, buildHref, isIconOnly }: any) => {
       const value = data?.link?.[key];
 
       if (!value) return null;

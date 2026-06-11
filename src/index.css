@@ -8,51 +8,51 @@
 
 @layer base {
   :root {
-    --background: 220 20% 4%;
-    --foreground: 210 40% 98%;
+    --background: 0 0% 98%;
+    --foreground: 0 0% 15%;
 
-    --card: 220 18% 8%;
-    --card-foreground: 210 40% 98%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 15%;
 
-    --popover: 220 18% 8%;
-    --popover-foreground: 210 40% 98%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 15%;
 
-    --primary: 185 100% 50%;
-    --primary-foreground: 220 20% 4%;
+    --primary: 260 100% 50%;
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 220 18% 12%;
-    --secondary-foreground: 210 40% 98%;
+    --secondary: 0 0% 95%;
+    --secondary-foreground: 0 0% 15%;
 
-    --muted: 220 18% 15%;
-    --muted-foreground: 215 20% 55%;
+    --muted: 0 0% 85%;
+    --muted-foreground: 0 0% 45%;
 
-    --accent: 185 100% 50%;
-    --accent-foreground: 220 20% 4%;
+    --accent: 280 100% 55%;
+    --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive-foreground: 0 0% 100%;
 
-    --border: 220 18% 18%;
-    --input: 220 18% 18%;
-    --ring: 185 100% 50%;
+    --border: 0 0% 92%;
+    --input: 0 0% 95%;
+    --ring: 260 100% 50%;
 
     --radius: 0.75rem;
 
     /* Custom design tokens */
-    --gradient-primary: linear-gradient(135deg, hsl(185 100% 50%), hsl(200 100% 60%));
-    --gradient-text: linear-gradient(90deg, hsl(185 100% 60%), hsl(280 100% 70%));
-    --gradient-hero: radial-gradient(ellipse at 50% 0%, hsl(185 100% 50% / 0.15) 0%, transparent 60%);
-    --glow-primary: 0 0 40px hsl(185 100% 50% / 0.3);
-    --glow-strong: 0 0 60px hsl(185 100% 50% / 0.4);
+    --gradient-primary: linear-gradient(135deg, hsl(260 100% 50%), hsl(280 100% 55%));
+    --gradient-text: linear-gradient(90deg, hsl(260 100% 50%), hsl(290 100% 60%));
+    --gradient-hero: radial-gradient(ellipse at 50% 0%, hsl(260 100% 50% / 0.08) 0%, transparent 60%);
+    --glow-primary: 0 0 40px hsl(260 100% 50% / 0.2);
+    --glow-strong: 0 0 60px hsl(260 100% 50% / 0.25);
 
-    --sidebar-background: 220 18% 6%;
-    --sidebar-foreground: 210 40% 98%;
-    --sidebar-primary: 185 100% 50%;
-    --sidebar-primary-foreground: 220 20% 4%;
-    --sidebar-accent: 220 18% 12%;
-    --sidebar-accent-foreground: 210 40% 98%;
-    --sidebar-border: 220 18% 18%;
-    --sidebar-ring: 185 100% 50%;
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 0 0% 15%;
+    --sidebar-primary: 260 100% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 0% 95%;
+    --sidebar-accent-foreground: 0 0% 15%;
+    --sidebar-border: 0 0% 92%;
+    --sidebar-ring: 260 100% 50%;
   }
 }
 
@@ -67,8 +67,8 @@
   }
 
   ::selection {
-    background: hsl(185 100% 50% / 0.3);
-    color: hsl(210 40% 98%);
+    background: hsl(260 100% 50% / 0.3);
+    color: hsl(0 0% 15%);
   }
   .font2 {
     font-family: 'Instrument Serif', system-ui, sans-serif;
